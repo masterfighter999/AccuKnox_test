@@ -10,8 +10,8 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 * **Answer:** Django signals are executed **synchronously** by default.
 * **Proof Code:**
-  * Signal Handler: [core/signals.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/core/signals.py#L14-L24)
-  * Verification View: [core/views.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/core/views.py#L9-L33)
+  * Signal Handler: [core/signals.py](./core/signals.py#L14-L24)
+  * Verification View: [core/views.py](./core/views.py#L9-L33)
 
 ---
 
@@ -19,8 +19,8 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 * **Answer:** Yes, Django signals run in the **same thread** as the caller.
 * **Proof Code:**
-  * Signal Handler: [core/signals.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/core/signals.py#L27-L38)
-  * Verification View: [core/views.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/core/views.py#L36-L54)
+  * Signal Handler: [core/signals.py](./core/signals.py#L27-L38)
+  * Verification View: [core/views.py](./core/views.py#L36-L54)
 
 ---
 
@@ -28,8 +28,8 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 * **Answer:** Yes, Django signals run in the **same database transaction** as the caller.
 * **Proof Code:**
-  * Signal Handler: [core/signals.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/core/signals.py#L41-L53)
-  * Verification View: [core/views.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/core/views.py#L57-L91)
+  * Signal Handler: [core/signals.py](./core/signals.py#L41-L53)
+  * Verification View: [core/views.py](./core/views.py#L57-L91)
 
 ---
 
@@ -37,7 +37,7 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 ### Rectangle Class
 
-* **Implementation:** [rectangle.py](file:///c:/Users/swaya/Downloads/AccuKnox_test/rectangle.py)
+* **Implementation:** [rectangle.py](./rectangle.py)
 
 ---
 
