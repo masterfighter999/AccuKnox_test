@@ -10,8 +10,8 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 * **Answer:** Django signals are executed **synchronously** by default.
 * **Proof Code:**
-  * Signal Handler: [core/signals.py](./core/signals.py#L14-L24)
-  * Verification View: [core/views.py](./core/views.py#L9-L33)
+  * Signal Handler: [core/signals.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/core/signals.py#L19-L25)
+  * Verification View: [core/views.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/core/views.py#L11-L36)
 
 ---
 
@@ -19,8 +19,8 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 * **Answer:** Yes, Django signals run in the **same thread** as the caller.
 * **Proof Code:**
-  * Signal Handler: [core/signals.py](./core/signals.py#L27-L38)
-  * Verification View: [core/views.py](./core/views.py#L36-L54)
+  * Signal Handler: [core/signals.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/core/signals.py#L33-L40)
+  * Verification View: [core/views.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/core/views.py#L39-L59)
 
 ---
 
@@ -28,8 +28,8 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 * **Answer:** Yes, Django signals run in the **same database transaction** as the caller.
 * **Proof Code:**
-  * Signal Handler: [core/signals.py](./core/signals.py#L41-L53)
-  * Verification View: [core/views.py](./core/views.py#L57-L91)
+  * Signal Handler: [core/signals.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/core/signals.py#L48-L55)
+  * Verification View: [core/views.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/core/views.py#L62-L95)
 
 ---
 
@@ -37,7 +37,7 @@ This project provides concrete proof for the behavior of Django signals and impl
 
 ### Rectangle Class
 
-* **Implementation:** [rectangle.py](./rectangle.py)
+* **Implementation:** [rectangle.py](https://github.com/masterfighter999/AccuKnox_test/blob/main/rectangle.py)
 
 ---
 
